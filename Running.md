@@ -14,7 +14,7 @@ Usage: ./maze.exe [-h] (rows cols | [rows cols] -r) [-s <r> <c>] [-e <r> <c>] [-
         cols : the number of columns in the maze
         -r : generate a random maze (for this, rows and cols are optional)
         -h : display this information
-        -s : the starting position, e.g., '-s <row> <column>'; default = (0, 0)
+        -s : the starting position, e.g., '-s 5 10'; default = (0, 0)
         -e : position of the exit; default = (rows - 1, cols - 1)
         -k : position for a key to be placed, may be given multiple times
         No arguments is equivalent to "-r".
