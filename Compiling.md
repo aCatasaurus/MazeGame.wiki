@@ -1,4 +1,3 @@
-# Compilation Instructions
 ## Targets
 The project is targeted at Linux Mint and Windows 10.
 
